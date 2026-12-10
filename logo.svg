@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="Partnerbeds">
-  <rect x="4" y="8" width="48" height="48" rx="11" fill="#0f2742"/>
-  <rect x="13" y="19" width="4.5" height="26" rx="1.5" fill="#c8963e"/>
-  <rect x="13" y="32" width="30" height="7" rx="2" fill="#c8963e"/>
-  <rect x="20" y="25" width="10" height="6" rx="2.5" fill="#ffffff"/>
-  <rect x="38.5" y="39" width="4.5" height="6" rx="1.5" fill="#c8963e"/>
-  <text x="64" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#0f2742">Partner<tspan fill="#c8963e">beds</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 48" width="224" height="48" role="img" aria-label="Partnerbeds">
+  <circle cx="24" cy="24" r="22" fill="#0a2a33"/>
+  <path d="M10 31 Q24 8 38 31" fill="none" stroke="#bcd9d3" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="24" cy="19.5" r="3.4" fill="#d98e1f"/>
+  <circle cx="10" cy="31" r="2.2" fill="#f2f5f3"/>
+  <circle cx="38" cy="31" r="2.2" fill="#f2f5f3"/>
+  <text x="58" y="31.5" font-family="Georgia, 'Times New Roman', serif" font-size="25" fill="#0a2a33" letter-spacing="-0.2">Partnerbeds</text>
 </svg>
