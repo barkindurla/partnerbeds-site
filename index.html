@@ -7,174 +7,37 @@
 <meta name="description" content="Partnerbeds is a B2B hotel bed bank. Trade rates for hotels in Albania, Montenegro, Bosnia and Herzegovina, Croatia, Turkey, Dubai and Qatar, for travel agencies and tour operators in the UK and Spain.">
 <meta name="theme-color" content="#0a2a33">
 <meta property="og:title" content="Partnerbeds | Hotel rooms for the travel trade">
-<meta property="og:description" content="B2B hotel bed bank. Direct hotel contracts from the Adriatic to the Gulf.">
+<meta property="og:description" content="Partnerbeds is a B2B hotel bed bank. Trade rates for hotels in Albania, Montenegro, Bosnia and Herzegovina, Croatia, Turkey, Dubai and Qatar, for travel agencies and tour operators in the UK and Spain.">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --limestone:#f2f5f3;
-    --paper:#e5eeeb;
-    --ink:#0a2a33;
-    --ink-soft:#33525b;
-    --adriatic:#0f5c6e;
-    --glass:#bcd9d3;
-    --lantern:#d98e1f;
-    --line:rgba(10,42,51,.16);
-    --serif:"Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
-    --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    --pad:clamp(20px,4.4vw,56px);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-  body{font-family:var(--sans);font-size:1.0625rem;line-height:1.62;color:var(--ink);background:var(--limestone);-webkit-font-smoothing:antialiased}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
-    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .04  0 0 0 0 .16  0 0 0 0 .2  0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-  main,header,footer{position:relative;z-index:1}
-  a{color:inherit}
-  img,svg{display:block;max-width:100%}
-  .wrap{max-width:1240px;margin:0 auto;padding-left:var(--pad);padding-right:var(--pad)}
-  :focus-visible{outline:2px solid var(--lantern);outline-offset:3px;border-radius:3px}
-
-  /* ---------- header ---------- */
-  .site-head{padding-top:22px}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px}
-  .brand img{height:42px;width:auto}
-  .bar nav{display:flex;align-items:center;gap:30px;font-size:.96rem}
-  .bar nav a{text-decoration:none;color:var(--ink-soft)}
-  .bar nav a:hover{color:var(--ink)}
-  .bar nav a.btn{color:var(--limestone)}
-  .bar nav a.btn:hover{color:var(--limestone)}
-  .btn{display:inline-flex;align-items:center;justify-content:center;font:500 1rem/1 var(--sans);text-decoration:none;padding:16px 26px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--limestone);transition:background .2s,color .2s,transform .2s}
-  .btn:hover{background:var(--adriatic);border-color:var(--adriatic)}
-  .btn.small{padding:11px 20px;font-size:.93rem;white-space:nowrap}
-  .btn.glass{background:var(--glass);border-color:var(--glass);color:var(--ink)}
-  .btn.glass:hover{background:#d3e9e4;border-color:#d3e9e4}
-  .link{color:var(--adriatic);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
-  .link:hover{color:var(--ink)}
-
-  /* ---------- hero ---------- */
-  .hero{padding:clamp(36px,6vw,84px) 0 clamp(56px,8vw,112px)}
-  .hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
-  h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.018em}
-  h1{font-size:clamp(2.6rem,4.7vw,4.2rem);line-height:1.02;font-variation-settings:"opsz" 72;margin-bottom:26px}
-  .lede{font-size:1.14rem;color:var(--ink-soft);max-width:34em;margin-bottom:34px}
-  .actions{display:flex;flex-wrap:wrap;align-items:center;gap:22px 28px}
-
-  .chart-card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(229,238,235,.6));border-radius:6px;padding:clamp(10px,1.8vw,22px)}
-  .chart{width:100%;height:auto;overflow:visible}
-  .chart .grid line{stroke:var(--ink);stroke-opacity:.09;stroke-width:1}
-  .chart .tick{font:500 16px var(--sans);fill:var(--ink);fill-opacity:.42}
-  .chart .frame{fill:none;stroke:var(--ink);stroke-opacity:.22;stroke-width:1}
-  .chart .arc{stroke:var(--adriatic);stroke-width:1.5;stroke-opacity:.55;stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-opacity .25s,stroke-width .25s}
-  .js .chart .arc{stroke-dashoffset:1;animation:draw 1.9s cubic-bezier(.3,.7,.2,1) forwards;animation-delay:calc(.25s + var(--i) * .07s)}
-  @keyframes draw{to{stroke-dashoffset:0}}
-  .chart .origin .ring{fill:none;stroke:var(--ink);stroke-width:1.2}
-  .chart .origin .core{fill:var(--ink)}
-  .chart .place{font:italic 400 29px var(--serif);fill:var(--ink)}
-  .chart .note{font:italic 400 26px var(--serif);fill:var(--ink-soft)}
-  .chart .dest{cursor:pointer}
-  .chart .dest .halo{fill:var(--lantern);fill-opacity:0;transition:fill-opacity .25s}
-  .chart .dest .dot{fill:var(--lantern)}
-  .chart .compass{fill:none;stroke:var(--ink);stroke-opacity:.34;stroke-width:1.4}
-  .chart .compass .fillstar{fill:var(--ink);fill-opacity:.34;stroke:none}
-  .chart .title{font:italic 400 24px var(--serif);fill:var(--ink-soft)}
-  .chart .dest .dl{font:600 21px var(--sans);fill:var(--ink);opacity:0;transition:opacity .2s}
-  .chart .dest.always .dl{opacity:.72}
-  .chart.has-active .arc{stroke-opacity:.08}
-  .chart.has-active .arc.on{stroke-opacity:1;stroke-width:2.6}
-  .chart.has-active .dest{opacity:.35}
-  .chart.has-active .dest.on{opacity:1}
-  .chart .dest.on .halo{fill-opacity:.28}
-  .chart .dest.on .dl{opacity:1}
-
-  .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-  .pill{font:500 .92rem/1 var(--sans);padding:10px 16px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.55);color:var(--ink);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-  .pill:hover,.pill.on,.pill[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--limestone)}
-  .legend-note{font-size:.9rem;color:var(--ink-soft);margin-top:14px;max-width:46em}
-
-  /* ---------- sections ---------- */
-  section{padding:clamp(64px,9vw,128px) 0}
-  .band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .sec-head{max-width:30em;margin-bottom:clamp(36px,5vw,64px)}
-  h2{font-size:clamp(2rem,3.9vw,3.2rem);line-height:1.08;font-variation-settings:"opsz" 56}
-  .sec-head p{margin-top:14px;color:var(--ink-soft)}
-
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
-  .step{padding:30px clamp(18px,2.4vw,36px) 6px 0}
-  .step + .step{padding-left:clamp(18px,2.4vw,36px);border-left:1px solid var(--line)}
-  .step .n{font:italic 300 3.6rem/1 var(--serif);color:var(--adriatic);margin-bottom:18px;font-variation-settings:"opsz" 72}
-  .step h3{font-size:1.5rem;line-height:1.2;margin-bottom:10px}
-  .step p{color:var(--ink-soft);max-width:26em}
-
-  .rows{border-top:1px solid var(--line)}
-  .row{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;padding:30px 0;border-bottom:1px solid var(--line);align-items:baseline}
-  .row h3{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.1}
-  .row p{color:var(--ink-soft);max-width:34em}
-
-  /* ---------- contact ---------- */
-  .contact{background:var(--ink);color:var(--limestone)}
-  .contact h2{font-size:clamp(2.2rem,5vw,4.1rem);line-height:1.04;max-width:14em;margin-bottom:22px;font-variation-settings:"opsz" 72}
-  .contact p{color:var(--glass);max-width:32em;margin-bottom:36px}
-  .contact .addr{display:block;margin-top:26px;font:italic 400 clamp(1.3rem,2.4vw,1.8rem)/1.2 var(--serif);color:var(--limestone);text-decoration:none;border-bottom:1px solid rgba(188,217,211,.4);width:max-content;max-width:100%;padding-bottom:4px}
-  .contact .addr:hover{border-color:var(--lantern)}
-  footer{background:var(--ink);color:var(--glass);padding:0 0 34px;font-size:.92rem}
-  .foot{border-top:1px solid rgba(188,217,211,.22);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-
-  /* ---------- responsive ---------- */
-  @media (max-width:940px){
-    .hero-grid{grid-template-columns:1fr}
-    .bar nav a.hide-sm{display:none}
-  }
-  @media (max-width:720px){
-    .steps{grid-template-columns:1fr}
-    .step + .step{padding-left:0;border-left:0;border-top:1px solid var(--line);margin-top:26px;padding-top:30px}
-    .row{grid-template-columns:1fr;gap:10px}
-    .brand img{height:34px}
-    .btn.small{padding:10px 15px;font-size:.84rem}
-    .bar{gap:10px}
-    .chart .place{font-size:38px}
-    .chart .dest .dl{font-size:28px}
-    .chart .note{font-size:33px}
-    .chart .tick{font-size:20px}
-  }
-  @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto}
-    .js .chart .arc{animation:none;stroke-dashoffset:0}
-    *{transition:none!important}
-  }
-</style>
+<link rel="stylesheet" href="f1.css">
+<link rel="stylesheet" href="f2.css">
+<link rel="stylesheet" href="f3.css">
+<link rel="stylesheet" href="f4.css">
+<link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
 <header class="site-head">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Partnerbeds home"><img src="logo.svg" alt="Partnerbeds" width="196" height="42"></a>
-    <nav aria-label="Main">
-      <a class="hide-sm" href="#how">How it works</a>
-      <a class="hide-sm" href="#who">Who we work with</a>
-      <a class="btn small" href="mailto:sales@partnerbeds.com?subject=Trade%20rates%20request">Request trade rates</a>
-    </nav>
-  </div>
+<div class="wrap bar">
+<a class="brand" href="index.html" aria-label="Partnerbeds home"><img src="logo.svg" alt="Partnerbeds" width="196" height="42"></a>
+<nav aria-label="Main"><span class="nav-links"><a href="destinations.html">Destinations</a><a href="partners.html">Partners</a><a href="hotels.html">Hotels</a><a href="about.html">About</a></span><a class="btn small" href="partners.html#apply">Apply for access</a></nav>
+</div>
 </header>
-
 <main id="top">
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <h1>Hotel rooms from the Adriatic to the Gulf, for the travel trade.</h1>
-        <p class="lede">Partnerbeds is a B2B bed bank. We contract directly with hotels in Albania, Montenegro, Bosnia and Herzegovina, Croatia, Turkey, Dubai and Qatar, and offer those rooms to travel agencies and tour operators in the UK and Spain.</p>
-        <div class="actions">
-          <a class="btn" href="mailto:sales@partnerbeds.com?subject=Trade%20rates%20request">Request trade rates</a>
-          <a class="link" href="#how">See how it works</a>
-        </div>
-      </div>
-      <div>
-        <div class="chart-card">
-          <svg class="chart" viewBox="0 0 1000 600" role="img" aria-labelledby="chart-title chart-desc" xmlns="http://www.w3.org/2000/svg">
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<h1>Hotel rooms from the Adriatic to the Gulf, for the travel trade.</h1>
+<p class="lede">Partnerbeds is a B2B bed bank. We contract directly with hotels in Albania, Montenegro, Bosnia and Herzegovina, Croatia, Turkey, Dubai and Qatar, and offer those rooms to travel agencies and tour operators in the UK and Spain.</p>
+<div class="actions">
+<a class="btn" href="partners.html#apply">Apply for trade access</a>
+<a class="link" href="#how">See how it works</a>
+</div>
+</div>
+<div>
+<div class="chart-card">
+<svg class="chart" viewBox="0 0 1000 600" role="img" aria-labelledby="chart-title chart-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="chart-title">Routes from London and Madrid to Partnerbeds hotel destinations</title>
 <desc id="chart-desc">A route chart linking London and Madrid with Albania, Montenegro, Bosnia and Herzegovina, Croatia, Turkey, Qatar and Dubai.</desc>
 <g class="grid">
@@ -227,118 +90,99 @@
 <g class="dest always" data-dest="qatar"><circle cx="862.0" cy="497.2" r="11" class="halo"/><circle cx="862.0" cy="497.2" r="4.2" class="dot"/><text x="852.0" y="515.2" text-anchor="end" class="dl">Qatar</text></g>
 <g class="dest always" data-dest="dubai"><circle cx="918.7" cy="498.8" r="11" class="halo"/><circle cx="918.7" cy="498.8" r="4.2" class="dot"/><text x="918.7" y="484.8" text-anchor="middle" class="dl">Dubai</text></g>
 </svg>
-        </div>
-        <div class="legend" role="group" aria-label="Highlight a destination on the chart"><button type="button" class="pill" data-dest="albania" aria-pressed="false">Albania</button><button type="button" class="pill" data-dest="montenegro" aria-pressed="false">Montenegro</button><button type="button" class="pill" data-dest="bosnia" aria-pressed="false">Bosnia and Herzegovina</button><button type="button" class="pill" data-dest="croatia" aria-pressed="false">Croatia</button><button type="button" class="pill" data-dest="turkey" aria-pressed="false">Turkey</button><button type="button" class="pill" data-dest="qatar" aria-pressed="false">Qatar</button><button type="button" class="pill" data-dest="dubai" aria-pressed="false">Dubai</button></div>
-        <p class="legend-note">Where our partners book from, and where their guests stay. Choose a destination to follow its route.</p>
-      </div>
-    </div>
-  </div>
-
-  <section id="how" class="band">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>From hotel contract to confirmed booking.</h2>
-        <p>One simple chain, with the same team at every stage.</p>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="n">1</div>
-          <h3>We contract with hotels</h3>
-          <p>We agree rates and room allotments directly with hotels in each destination.</p>
-        </div>
-        <div class="step">
-          <div class="n">2</div>
-          <h3>We share trade rates</h3>
-          <p>Approved partners receive rates and availability meant for the trade, not the public.</p>
-        </div>
-        <div class="step">
-          <div class="n">3</div>
-          <h3>You book through one desk</h3>
-          <p>Send a request with your dates and group size. We confirm with the hotel and stay on the booking until check-in.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="who">
-    <div class="wrap">
-      <div class="sec-head">
-        <h2>Built for trade buyers, open to hotels.</h2>
-      </div>
-      <div class="rows">
-        <div class="row">
-          <h3>United Kingdom</h3>
-          <p>Travel agencies and tour operators based in the UK can ask us for trade access and rates.</p>
-        </div>
-        <div class="row">
-          <h3>Spain</h3>
-          <p>The same applies to agencies and tour operators in Spain.</p>
-        </div>
-        <div class="row">
-          <h3>Hotels</h3>
-          <p>If your hotel is in one of our destinations and you want to reach UK and Spanish trade buyers, write to us.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <h2>Tell us the destination, the dates and the group size.</h2>
-      <p>We will come back to you with options and trade rates.</p>
-      <a class="btn glass" href="mailto:sales@partnerbeds.com?subject=Rate%20request">Email our sales team</a>
-      <a class="addr" href="mailto:sales@partnerbeds.com">sales@partnerbeds.com</a>
-    </div>
-  </section>
+</div>
+<div class="legend" role="group" aria-label="Highlight a destination on the chart"><button type="button" class="pill" data-dest="albania" aria-pressed="false">Albania</button><button type="button" class="pill" data-dest="montenegro" aria-pressed="false">Montenegro</button><button type="button" class="pill" data-dest="bosnia" aria-pressed="false">Bosnia and Herzegovina</button><button type="button" class="pill" data-dest="croatia" aria-pressed="false">Croatia</button><button type="button" class="pill" data-dest="turkey" aria-pressed="false">Turkey</button><button type="button" class="pill" data-dest="qatar" aria-pressed="false">Qatar</button><button type="button" class="pill" data-dest="dubai" aria-pressed="false">Dubai</button></div>
+<p class="legend-note">Where our partners book from, and where their guests stay. Choose a destination to follow its route.</p>
+</div>
+</div>
+</div>
+<section id="how" class="band">
+<div class="wrap">
+<div class="sec-head">
+<h2>From hotel contract to confirmed booking.</h2>
+<p>One simple chain, with the same team at every stage.</p>
+</div>
+<div class="steps">
+<div class="step">
+<div class="n">1</div>
+<h3>We contract with hotels</h3>
+<p>We agree rates and room allotments directly with hotels in each destination.</p>
+</div>
+<div class="step">
+<div class="n">2</div>
+<h3>We share trade rates</h3>
+<p>Approved partners receive rates and availability meant for the trade, not the public.</p>
+</div>
+<div class="step">
+<div class="n">3</div>
+<h3>You book through one desk</h3>
+<p>Send a request with your dates and group size. We confirm with the hotel and stay on the booking until check-in.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="who">
+<div class="wrap">
+<div class="sec-head">
+<h2>Built for trade buyers, open to hotels.</h2>
+</div>
+<div class="rows">
+<div class="row">
+<h3>United Kingdom</h3>
+<p>Travel agencies and tour operators based in the UK can ask us for trade access and rates.</p>
+</div>
+<div class="row">
+<h3>Spain</h3>
+<p>The same applies to agencies and tour operators in Spain.</p>
+</div>
+<div class="row">
+<h3>Hotels</h3>
+<div>
+<p>If your hotel is in one of our destinations and you want to reach UK and Spanish trade buyers, write to us.</p>
+<div class="row-links"><a class="link" href="partners.html#apply">Apply for trade access</a><a class="link" href="hotels.html#apply">List your hotel</a></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Tell us the destination, the dates and the group size.</h2>
+<p>We will come back to you with options and trade rates.</p>
+<a class="btn glass" href="mailto:sales@partnerbeds.com?subject=Rate%20request">Email our sales team</a>
+<a class="addr" href="mailto:sales@partnerbeds.com">sales@partnerbeds.com</a>
+</div>
+</section>
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div>&copy; 2026 Partnerbeds. Trade only.</div>
-    <div>sales@partnerbeds.com</div>
-  </div>
+<footer class="site-foot">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<div class="foot-brand">Partnerbeds</div>
+<p>Hotel rooms for the travel trade.</p>
+<p>Trade only. We do not sell to the public.</p>
+</div>
+<div>
+<div class="foot-h">Explore</div>
+<ul>
+<li><a href="destinations.html">Destinations</a></li>
+<li><a href="partners.html">Travel partners</a></li>
+<li><a href="hotels.html">Hotels</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="faq.html">FAQ</a></li>
+<li><a href="privacy.html">Privacy and cookies</a></li>
+</ul>
+</div>
+<div>
+<div class="foot-h">Company details</div>
+<p>Partnerbeds is a trading name of BBD Group Companies Limited, a company registered in England and Wales with company number 16271310.</p>
+<p>Registered office: 55 George Street, Hove, England, BN3 3YB.</p>
+<p>Email: <a href="mailto:sales@partnerbeds.com">sales@partnerbeds.com</a></p>
+</div>
+</div>
+<div class="foot-base">&copy; 2026 BBD Group Companies Limited. All rights reserved.</div>
+</div>
 </footer>
-
-<script>
-(function(){
-  var chart=document.querySelector('.chart');
-  if(!chart) return;
-  var arcs=[].slice.call(chart.querySelectorAll('.arc'));
-  var dests=[].slice.call(chart.querySelectorAll('.dest'));
-  var pills=[].slice.call(document.querySelectorAll('.pill'));
-  var pinned=null;
-  function show(id){
-    chart.classList.add('has-active');
-    arcs.forEach(function(a){a.classList.toggle('on',a.getAttribute('data-dest')===id)});
-    dests.forEach(function(d){d.classList.toggle('on',d.getAttribute('data-dest')===id)});
-    pills.forEach(function(p){p.classList.toggle('on',p.getAttribute('data-dest')===id)});
-  }
-  function clear(){
-    if(pinned){show(pinned);return}
-    chart.classList.remove('has-active');
-    arcs.concat(dests,pills).forEach(function(n){n.classList.remove('on')});
-  }
-  function toggle(id){
-    pinned=(pinned===id)?null:id;
-    pills.forEach(function(p){p.setAttribute('aria-pressed',String(p.getAttribute('data-dest')===pinned))});
-    clear();
-    if(pinned) show(pinned);
-  }
-  pills.forEach(function(p){
-    var id=p.getAttribute('data-dest');
-    p.addEventListener('mouseenter',function(){show(id)});
-    p.addEventListener('mouseleave',clear);
-    p.addEventListener('focus',function(){show(id)});
-    p.addEventListener('blur',clear);
-    p.addEventListener('click',function(){toggle(id)});
-  });
-  dests.forEach(function(d){
-    var id=d.getAttribute('data-dest');
-    d.addEventListener('mouseenter',function(){show(id)});
-    d.addEventListener('mouseleave',clear);
-    d.addEventListener('click',function(){toggle(id)});
-  });
-})();
-</script>
+<script src="site.js"></script>
 </body>
 </html>
